@@ -11,7 +11,7 @@ This code example has a three project structure: CM33 secure, CM33 non-secure, a
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-psoc-edge-gfx-cpu-gpu-rendering)
 
-[Provide feedback on this code example.](https://cypress.co1.qualtrics.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyMzkyNTIiLCJTcGVjIE51bWJlciI6IjAwMi0zOTI1MiIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IEVkZ2UgTUNVOiBHcmFwaGljcyByZW5kZXJpbmcgdXNpbmcgQ1BVIHZzLiBHUFUiLCJyaWQiOiJuZXJsaWthciIsIkRvYyB2ZXJzaW9uIjoiMi4wLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiSUNXIiwiRG9jIEZhbWlseSI6IlBTT0MifQ==)
+[Provide feedback on this code example.](https://cypress.co1.qualtrics.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyMzkyNTIiLCJTcGVjIE51bWJlciI6IjAwMi0zOTI1MiIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IEVkZ2UgTUNVOiBHcmFwaGljcyByZW5kZXJpbmcgdXNpbmcgQ1BVIHZzLiBHUFUiLCJyaWQiOiJuZXJsaWthciIsIkRvYyB2ZXJzaW9uIjoiMi4wLjEiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiSUNXIiwiRG9jIEZhbWlseSI6IlBTT0MifQ==)
 
 See the [Design and implementation](docs/design_and_implementation.md) for the functional description of this code example.
 
@@ -49,11 +49,11 @@ Ensure the following jumper and pin configuration on board.
 ### Supported display and electrical connection with KIT_PSE84_EVAL 
 
 - **Waveshare 4.3 inch Raspberry Pi DSI 800*480 display:** <br>
-  Connect the FPC 15-pin cable between the display connector and the PSOC&trade; Edge E84's RPI MIPI DSI connector as outlined in the table below and shown in Figure 1.
+  Connect the FPC 15-pin cable between the display connector and the PSOC&trade; Edge E84's RPi MIPI DSI connector as outlined in the table below and shown in Figure 1.
 
   Display's Connector | PSOC&trade; Edge E84 Evaluation Kit's connector
   ------------------- | ----------------------------------------------------
-  DSI connector       | J38
+  DSI connector       | J39
 
   **Figure 1. Display connection with PSOC&trade; Edge E84 evaluation kit**
 
@@ -76,7 +76,7 @@ See [Using the code example](docs/using_the_code_example.md) for instructions on
 
 2. Connect the board to your PC using the provided USB cable through the KitProg3 USB connector
 
-3. In the *<application\>/common.mk* file, update the `GPU_DISABLED` variable based on your choice of app from the following use cases:
+3. In the *<application\>/proj_cm55/Makefile.mk* file, update the `GPU_DISABLED` variable based on your choice of app from the following use cases:
 
    - Set the value of `GPU_DISABLED` to `1` (default) to build the **GPU-disabled app**. In this case, the target image will be displayed using its pixel data array, which is passed directly to the frame buffer setting function to display the image
 
@@ -145,7 +145,8 @@ Document title: *CE239252* – *PSOC&trade; Edge MCU: Graphics rendering using C
  Version | Description of change
  ------- | ---------------------
  1.x.0   | New code example <br> Early access release
- 2.0.0   | GitHub release 
+ 2.0.0   | GitHub release
+ 2.0.1   | Updated design.modus <br> Bug fixes
 <br>
 
 

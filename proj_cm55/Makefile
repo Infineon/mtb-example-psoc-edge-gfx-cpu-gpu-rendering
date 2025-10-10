@@ -7,7 +7,7 @@
 #
 ################################################################################
 # \copyright
-# Copyright 2025, Cypress Semiconductor Corporation (an Infineon company)
+# (c) 2025-2025, Infineon Technologies AG, or an affiliate of Infineon Technologies AG.
 # SPDX-License-Identifier: Apache-2.0
 # 
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -54,6 +54,13 @@ VERBOSE=
 # added to the build
 #
 
+# Variable to build GPU rendered or CPU rendered graphics application.
+#
+# For GPU rendering: GPU_DISABLED=0
+# For CPU rendering: GPU_DISABLED=1
+#
+GPU_DISABLED=1
+
 ifeq ($(GPU_DISABLED), 1)
 
 DEFINES += GPU_DISABLED_APP
@@ -61,17 +68,11 @@ DEFINES += GPU_DISABLED_APP
 CY_IGNORE+=./gpu_enabled_app.c
 CY_IGNORE+=./gpu_enabled_app.h
 
-COMPONENTS += FREERTOS RTOS_AWARE
-
-DEFINES += _BARE_METAL=0
-
-else
-
-COMPONENTS += FREERTOS RTOS_AWARE
-
-DEFINES += _BARE_METAL=0
-
 endif
+
+COMPONENTS += FREERTOS RTOS_AWARE
+
+DEFINES += _BARE_METAL=0
 
 # Like COMPONENTS, but disable optional code that was enabled by default.
 DISABLE_COMPONENTS=
