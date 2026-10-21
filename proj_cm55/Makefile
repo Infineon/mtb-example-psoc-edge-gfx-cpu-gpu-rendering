@@ -72,7 +72,7 @@ endif
 
 COMPONENTS += FREERTOS RTOS_AWARE
 
-DEFINES += _BARE_METAL=0
+DEFINES += _BAREMETAL=0
 
 # Like COMPONENTS, but disable optional code that was enabled by default.
 DISABLE_COMPONENTS=
